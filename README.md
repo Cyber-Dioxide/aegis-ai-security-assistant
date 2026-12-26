@@ -199,20 +199,6 @@ No. Aegis is a **defensive** tool. It supports defenders, students and **authori
 
 Need help deploying Aegis, a private on-premise LLM, or a security assessment? Talk to the team behind it:
 
-| Channel | |
-|---|---|
-| 🌐 Website | [hiderox.com](https://hiderox.com) |
-| ✉️ Email | [info@hiderox.com](mailto:info@hiderox.com) |
-| 💬 Telegram | [@hiderox](https://t.me/hiderox) (fastest response) |
-| 📱 WhatsApp | [+44 7598 820751](https://wa.me/447598820751) |
-| 💼 LinkedIn | [Hiderox Technologies](https://linkedin.com/company/hiderox-technologies) |
-| 📅 Book a free 30-min consultation | [tidycal.com/hiderox](https://tidycal.com/hiderox) |
-| 🐙 GitHub | [github.com/hiderox](https://github.com/hiderox) |
-
-- **Bugs & feature requests:** open a [GitHub issue](../../issues).
-- **Security vulnerabilities:** please report privately; see [SECURITY.md](SECURITY.md).
-
-**Hiderox services:** privacy engineering · security audits · LLM red teaming & prompt-injection testing · private & on-premise LLM deployment · secure RAG & AI agents · hardware MFA · encrypted backup & disaster recovery · 24/7 monitoring. [Explore services →](https://hiderox.com/services)
 
 ## 🙌 Contributing
 
